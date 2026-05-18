@@ -91,7 +91,7 @@
             // 
             // btnBalik
             // 
-            btnBalik.Location = new Point(176, 132);
+            btnBalik.Location = new Point(178, 132);
             btnBalik.Name = "btnBalik";
             btnBalik.Size = new Size(75, 23);
             btnBalik.TabIndex = 7;
